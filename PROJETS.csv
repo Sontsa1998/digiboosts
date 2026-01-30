@@ -1,0 +1,26 @@
+﻿ID_Projet,Nom_Projet,Client,Secteur,Chef_Projet,Date_Debut,Date_Fin_Prevue,Date_Fin_Reelle,Statut,Budget_Initial,Type_Projet,Methodologie,Priorite
+P001,Refonte site e-commerce,TechStyle,E-commerce,Marie Dubois,2024-01-15,2024-06-30,2024-07-15,Terminé,65000,Site web,Agile,Haute
+P002,Dashboard RH analytics,GroupeHR Plus,Finance,Thomas Martin,2024-02-01,2024-05-31,2024-05-28,Terminé,25000,BI/Analytics,Waterfall,Moyenne
+P003,Application mobile santé,MediCare Connect,Santé,Sophie Laurent,2024-03-10,2024-09-30,2024-10-20,Terminé,60000,Application mobile,Agile,Haute
+P004,Plateforme IoT industrielle,IndusTech,Industrie,Pierre Rousseau,2024-04-01,2024-12-31,,En cours,170000,Infrastructure,Hybride,Haute
+P005,Chatbot IA service client,ServicePro,E-commerce,Marie Dubois,2024-05-15,2024-08-31,,En retard,65000,IA/ML,Agile,Haute
+P006,Portail citoyen,Mairie Centrale,Public,Lucas Petit,2024-01-20,2024-07-31,2024-07-30,Terminé,75000,Site web,Waterfall,Moyenne
+P007,Système de recommandation,MediaStream,E-commerce,Sophie Laurent,2024-06-01,2024-11-30,,En cours,110000,IA/ML,Agile,Haute
+P008,Tableau de bord financier,BankFirst,Finance,Thomas Martin,2024-03-01,2024-06-30,2024-06-28,Terminé,55000,BI/Analytics,Agile,Haute
+P009,Migration cloud Azure,IndusTech,Industrie,Pierre Rousseau,2024-07-01,2025-01-31,,En cours,100000,Infrastructure,Waterfall,Haute
+P010,App mobile gestion stocks,LogiPro,Industrie,Marie Dubois,2024-04-15,2024-09-30,2024-10-10,Terminé,45000,Application mobile,Agile,Moyenne
+P011,Analyse prédictive ventes,TechStyle,E-commerce,Sophie Laurent,2024-08-01,2024-12-31,,En cours,60000,IA/ML,Agile,Haute
+P012,Portail collaboratif RH,GroupeHR Plus,Finance,Lucas Petit,2024-05-01,2024-10-31,,En retard,75000,Site web,Hybride,Moyenne
+P013,Téléconsultation médicale,MediCare Connect,Santé,Thomas Martin,2024-06-15,2024-12-31,,En cours,100000,Application mobile,Agile,Haute
+P014,Dashboard domotique,SmartHome Corp,Industrie,Pierre Rousseau,2024-02-15,2024-07-31,2024-08-15,Terminé,50000,BI/Analytics,Agile,Faible
+P015,Plateforme e-learning,EduTech Academy,Public,Marie Dubois,2024-07-15,2025-02-28,,En cours,90000,Site web,Agile,Haute
+P016,Détection fraude bancaire,BankFirst,Finance,Sophie Laurent,2024-09-01,2025-03-31,,En cours,125000,IA/ML,Agile,Haute
+P017,Refonte intranet,ServicePro,E-commerce,Lucas Petit,2024-03-20,2024-08-31,2024-08-28,Terminé,50000,Site web,Waterfall,Faible
+P018,Optimisation supply chain,LogiPro,Industrie,Thomas Martin,2024-08-15,2025-01-31,,En cours,125000,BI/Analytics,Hybride,Haute
+P019,App mobile patients,MediCare Connect,Santé,Pierre Rousseau,2024-10-01,2025-04-30,,En cours,105000,Application mobile,Agile,Moyenne
+P020,Modernisation SI,Mairie Centrale,Public,Marie Dubois,2024-04-01,2024-11-30,,En retard,180000,Infrastructure,Waterfall,Haute
+P021,Marketplace B2B,TechStyle,E-commerce,Sophie Laurent,2024-09-15,2025-05-31,,En cours,115000,Site web,Agile,Haute
+P022,BI conformité réglementaire,BankFirst,Finance,Lucas Petit,2024-06-01,2024-11-30,,En cours,85000,BI/Analytics,Waterfall,Haute
+P023,Reconnaissance vocale IA,ServicePro,E-commerce,Thomas Martin,2024-10-15,2025-04-30,,En cours,95000,IA/ML,Agile,Moyenne
+P024,Maintenance prédictive,IndusTech,Industrie,Pierre Rousseau,2024-05-01,2024-12-31,,En cours,125000,IA/ML,Hybride,Haute
+P025,Dossier médical numérique,MediCare Connect,Santé,Sophie Laurent,2024-07-01,2025-02-28,,En cours,120000,Infrastructure,Waterfall,Haute

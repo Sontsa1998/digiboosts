@@ -1,0 +1,31 @@
+﻿ID_Ressource,Nom_Prenom,Poste,Niveau,TJM,Competences_Cles,Disponibilite
+R001,Alice Dupont,Chef de projet,Senior,750,"Agile, Scrum, PRINCE2",85
+R002,Bob Moreau,Data Analyst,Confirmé,550,"Power BI, SQL, Python",90
+R003,Clara Vincent,Développeur Full Stack,Senior,650,"React, Node.js, MongoDB",75
+R004,David Blanc,Designer UX/UI,Confirmé,500,"Figma, Adobe XD, Prototypage",80
+R005,Emma Leroy,Consultant BI,Senior,700,"Power BI, Tableau, DAX",70
+R006,Fabien Roux,Développeur Mobile,Confirmé,600,"React Native, Flutter, iOS",95
+R007,Gabrielle Simon,Data Scientist,Senior,800,"Python, TensorFlow, ML",60
+R008,Hugo Bertrand,Développeur Backend,Junior,400,"Java, Spring Boot, API",100
+R009,Iris Fontaine,Chef de projet,Confirmé,650,"Agile, Jira, Confluence",85
+R010,Jules Marchand,Architecte Cloud,Senior,850,"Azure, AWS, DevOps",65
+R011,Karine Durand,Data Analyst,Junior,380,"Excel, Power BI, SQL",100
+R012,Léo Girard,Développeur Frontend,Confirmé,550,"Vue.js, Angular, CSS",90
+R013,Marine Bonnet,QA Engineer,Confirmé,500,"Selenium, Jest, Testing",85
+R014,Nathan Perrin,Consultant BI,Confirmé,600,"Power BI, SQL Server, ETL",80
+R015,Olivia Moulin,Chef de projet,Junior,450,"Agile, Trello, Communication",95
+R016,Paul Laurent,Data Engineer,Senior,750,"Spark, Hadoop, Python",70
+R017,Quentin Mercier,Développeur Full Stack,Junior,420,"PHP, Laravel, MySQL",100
+R018,Rose Dubois,Designer UX/UI,Senior,650,"Sketch, InVision, User Research",75
+R019,Samuel Thomas,DevOps Engineer,Confirmé,700,"Docker, Kubernetes, CI/CD",80
+R020,Théa Robert,Data Scientist,Confirmé,680,"R, Python, Statistiques",85
+R021,Ugo Richard,Développeur Mobile,Senior,720,"Swift, Kotlin, Android",70
+R022,Valérie Petit,Consultant BI,Junior,420,"Power BI, Excel, Reporting",100
+R023,William Duval,Architecte Logiciel,Senior,850,"Microservices, DDD, Patterns",60
+R024,Xena Fournier,Scrum Master,Confirmé,600,"Scrum, Kanban, Facilitation",90
+R025,Yann Garnier,Data Analyst,Confirmé,580,"Tableau, SQL, Data Viz",85
+R026,Zoé Faure,Développeur Backend,Confirmé,620,"Python, Django, PostgreSQL",80
+R027,Arthur Caron,Chef de projet,Senior,780,"PMI, Risk Management, Budget",75
+R028,Béatrice Lemoine,QA Engineer,Junior,380,"Manual Testing, Jira, Bugzilla",100
+R029,Céline Arnaud,Data Engineer,Confirmé,650,"Azure Data Factory, Databricks",85
+R030,Damien Renard,Développeur Frontend,Senior,680,"React, TypeScript, Next.js",70
